@@ -2,6 +2,15 @@
   "club": "St Mary's College RFC",
   "results": [
     {
+      "date": "2026-11-28T14:30:00+01:00",
+      "home": "St. Mary’s College RFC",
+      "away": "University College Dublin Rugby",
+      "home_score": 21,
+      "away_score": 15,
+      "competition": "Energia All-Ireland League 1A 26/27",
+      "involves_smc": false
+    },
+    {
       "date": "2026-11-27T20:00:00+01:00",
       "home": "St. Mary’s College RFC 5",
       "away": "De La Salle Palmerston 3",
@@ -860,29 +869,11 @@
   "fixtures": [
     {
       "date": "2026-11-28T14:30:00+01:00",
-      "home": "Malahide RFC 2",
-      "away": "St. Mary’s College RFC 3",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Metro League - Division 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-11-28T14:30:00+01:00",
       "home": "Dublin University FC 3",
       "away": "St. Mary’s College RFC 4",
       "home_score": null,
       "away_score": null,
       "competition": "Metro League - Division 6",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-11-28T14:30:00+01:00",
-      "home": "St. Mary’s College RFC",
-      "away": "University College Dublin Rugby",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Energia All-Ireland League 1A 26/27",
       "involves_smc": false
     },
     {
@@ -1660,5 +1651,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-11-28T09:42:03+00:00"
+  "fetched_at": "2026-11-28T17:54:14+00:00"
 }

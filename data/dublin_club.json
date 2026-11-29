@@ -2,6 +2,15 @@
   "club": "St Mary's College RFC",
   "results": [
     {
+      "date": "2026-11-28T16:45:00+01:00",
+      "home": "St. Mary’s College RFC 2",
+      "away": "University College Dublin Rugby 2",
+      "home_score": 29,
+      "away_score": 22,
+      "competition": "Metro League - Division 1",
+      "involves_smc": false
+    },
+    {
       "date": "2026-11-28T14:30:00+01:00",
       "home": "Dublin University FC 3",
       "away": "St. Mary’s College RFC 4",
@@ -1642,5 +1651,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-11-29T03:52:24+00:00"
+  "fetched_at": "2026-11-29T12:52:27+00:00"
 }

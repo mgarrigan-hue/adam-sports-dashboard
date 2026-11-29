@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:52:26.530397+00:00",
+  "generated_at": "2026-11-29T21:05:22.578211+00:00",
   "source": "Jolpica F1 (Ergast successor)",
   "drivers": [
     {
@@ -8,8 +8,8 @@
       "code": "ANT",
       "nationality": "Italian",
       "team": "Mercedes",
-      "points": 402.0,
-      "wins": 9
+      "points": 427.0,
+      "wins": 10
     },
     {
       "rank": 2,
@@ -17,26 +17,26 @@
       "code": "VER",
       "nationality": "Dutch",
       "team": "Red Bull",
-      "points": 304.0,
+      "points": 316.0,
       "wins": 4
     },
     {
       "rank": 3,
-      "driver": "Lewis Hamilton",
-      "code": "HAM",
-      "nationality": "British",
-      "team": "Ferrari",
-      "points": 267.0,
-      "wins": 1
-    },
-    {
-      "rank": 4,
       "driver": "George Russell",
       "code": "RUS",
       "nationality": "British",
       "team": "Mercedes",
-      "points": 264.0,
+      "points": 282.0,
       "wins": 3
+    },
+    {
+      "rank": 4,
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "nationality": "British",
+      "team": "Ferrari",
+      "points": 275.0,
+      "wins": 1
     },
     {
       "rank": 5,
@@ -44,7 +44,7 @@
       "code": "NOR",
       "nationality": "British",
       "team": "McLaren",
-      "points": 264.0,
+      "points": 274.0,
       "wins": 3
     },
     {
@@ -53,7 +53,7 @@
       "code": "LEC",
       "nationality": "Monegasque",
       "team": "Ferrari",
-      "points": 250.0,
+      "points": 256.0,
       "wins": 1
     },
     {
@@ -62,7 +62,7 @@
       "code": "PIA",
       "nationality": "Australian",
       "team": "McLaren",
-      "points": 167.0,
+      "points": 182.0,
       "wins": 0
     },
     {
@@ -71,7 +71,7 @@
       "code": "HAD",
       "nationality": "French",
       "team": "Red Bull",
-      "points": 122.0,
+      "points": 126.0,
       "wins": 0
     },
     {
@@ -80,7 +80,7 @@
       "code": "LAW",
       "nationality": "New Zealander",
       "team": "RB F1 Team",
-      "points": 89.0,
+      "points": 91.0,
       "wins": 0
     },
     {
@@ -125,7 +125,7 @@
       "code": "BOR",
       "nationality": "Brazilian",
       "team": "Audi",
-      "points": 14.0,
+      "points": 15.0,
       "wins": 0
     },
     {
@@ -233,35 +233,35 @@
       "rank": 1,
       "team": "Mercedes",
       "nationality": "German",
-      "points": 666.0,
-      "wins": 12
+      "points": 709.0,
+      "wins": 13
     },
     {
       "rank": 2,
       "team": "Ferrari",
       "nationality": "Italian",
-      "points": 517.0,
+      "points": 531.0,
       "wins": 2
     },
     {
       "rank": 3,
       "team": "Red Bull",
       "nationality": "Austrian",
-      "points": 440.0,
+      "points": 456.0,
       "wins": 4
     },
     {
       "rank": 4,
       "team": "McLaren",
       "nationality": "British",
-      "points": 431.0,
+      "points": 456.0,
       "wins": 3
     },
     {
       "rank": 5,
       "team": "RB F1 Team",
       "nationality": "Italian",
-      "points": 114.0,
+      "points": 116.0,
       "wins": 0
     },
     {
@@ -282,7 +282,7 @@
       "rank": 8,
       "team": "Audi",
       "nationality": "German",
-      "points": 28.0,
+      "points": 29.0,
       "wins": 0
     },
     {

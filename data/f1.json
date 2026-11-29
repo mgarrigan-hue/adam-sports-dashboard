@@ -1,14 +1,7 @@
 {
-  "generated_at": "2026-11-29T12:52:24Z",
+  "generated_at": "2026-11-29T21:05:20Z",
   "season": "2026",
   "upcoming": [
-    {
-      "round": "22",
-      "race_name": "Qatar Grand Prix",
-      "circuit": "Lusail International Circuit",
-      "location": "Lusail, Qatar",
-      "date": "2026-11-29T16:00:00Z"
-    },
     {
       "round": "23",
       "race_name": "Abu Dhabi Grand Prix",
@@ -249,63 +242,63 @@
       "position": "1",
       "driver": "Andrea Kimi Antonelli",
       "team": "Mercedes",
-      "points": "402",
-      "wins": "9"
+      "points": "427",
+      "wins": "10"
     },
     {
       "position": "2",
       "driver": "Max Verstappen",
       "team": "Red Bull",
-      "points": "304",
+      "points": "316",
       "wins": "4"
     },
     {
       "position": "3",
-      "driver": "Lewis Hamilton",
-      "team": "Ferrari",
-      "points": "267",
-      "wins": "1"
+      "driver": "George Russell",
+      "team": "Mercedes",
+      "points": "282",
+      "wins": "3"
     },
     {
       "position": "4",
-      "driver": "George Russell",
-      "team": "Mercedes",
-      "points": "264",
-      "wins": "3"
+      "driver": "Lewis Hamilton",
+      "team": "Ferrari",
+      "points": "275",
+      "wins": "1"
     },
     {
       "position": "5",
       "driver": "Lando Norris",
       "team": "McLaren",
-      "points": "264",
+      "points": "274",
       "wins": "3"
     },
     {
       "position": "6",
       "driver": "Charles Leclerc",
       "team": "Ferrari",
-      "points": "250",
+      "points": "256",
       "wins": "1"
     },
     {
       "position": "7",
       "driver": "Oscar Piastri",
       "team": "McLaren",
-      "points": "167",
+      "points": "182",
       "wins": "0"
     },
     {
       "position": "8",
       "driver": "Isack Hadjar",
       "team": "Red Bull",
-      "points": "122",
+      "points": "126",
       "wins": "0"
     },
     {
       "position": "9",
       "driver": "Liam Lawson",
       "team": "RB F1 Team",
-      "points": "89",
+      "points": "91",
       "wins": "0"
     },
     {
@@ -340,7 +333,7 @@
       "position": "14",
       "driver": "Gabriel Bortoleto",
       "team": "Audi",
-      "points": "14",
+      "points": "15",
       "wins": "0"
     },
     {
@@ -425,31 +418,31 @@
     {
       "position": "1",
       "team": "Mercedes",
-      "points": "666",
-      "wins": "12"
+      "points": "709",
+      "wins": "13"
     },
     {
       "position": "2",
       "team": "Ferrari",
-      "points": "517",
+      "points": "531",
       "wins": "2"
     },
     {
       "position": "3",
       "team": "Red Bull",
-      "points": "440",
+      "points": "456",
       "wins": "4"
     },
     {
       "position": "4",
       "team": "McLaren",
-      "points": "431",
+      "points": "456",
       "wins": "3"
     },
     {
       "position": "5",
       "team": "RB F1 Team",
-      "points": "114",
+      "points": "116",
       "wins": "0"
     },
     {
@@ -467,7 +460,7 @@
     {
       "position": "8",
       "team": "Audi",
-      "points": "28",
+      "points": "29",
       "wins": "0"
     },
     {
@@ -490,117 +483,117 @@
     }
   ],
   "last_qualifying": {
-    "race_name": "Las Vegas Grand Prix",
-    "round": "21",
-    "date": "2026-11-22T04:00:00Z",
+    "race_name": "Qatar Grand Prix",
+    "round": "22",
+    "date": "2026-11-29T16:00:00Z",
     "results": [
       {
         "position": 1,
-        "driver": "Andrea Kimi Antonelli",
+        "driver": "George Russell",
         "team": "Mercedes",
-        "q1": "1:34.684",
-        "q2": "1:35.086",
-        "q3": "1:33.893"
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 2,
-        "driver": "Max Verstappen",
-        "team": "Red Bull",
-        "q1": "1:35.264",
-        "q2": "1:34.394",
-        "q3": "1:34.151"
+        "driver": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 3,
-        "driver": "George Russell",
-        "team": "Mercedes",
-        "q1": "1:34.664",
-        "q2": "1:34.617",
-        "q3": "1:34.224"
+        "driver": "Lando Norris",
+        "team": "McLaren",
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 4,
-        "driver": "Lando Norris",
+        "driver": "Oscar Piastri",
         "team": "McLaren",
-        "q1": "1:35.109",
-        "q2": "1:34.766",
-        "q3": "1:34.244"
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 5,
         "driver": "Isack Hadjar",
         "team": "Red Bull",
-        "q1": "1:35.413",
-        "q2": "1:35.064",
-        "q3": "1:34.592"
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 6,
-        "driver": "Arvid Lindblad",
-        "team": "RB F1 Team",
-        "q1": "1:35.456",
-        "q2": "1:34.963",
-        "q3": "1:34.668"
+        "driver": "Max Verstappen",
+        "team": "Red Bull",
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 7,
-        "driver": "Oscar Piastri",
-        "team": "McLaren",
-        "q1": "1:35.491",
-        "q2": "1:34.763",
-        "q3": "1:34.899"
+        "driver": "Charles Leclerc",
+        "team": "Ferrari",
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 8,
-        "driver": "Liam Lawson",
+        "driver": "Arvid Lindblad",
         "team": "RB F1 Team",
-        "q1": "1:35.489",
-        "q2": "1:35.048",
-        "q3": "1:35.090"
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 9,
-        "driver": "Pierre Gasly",
-        "team": "Alpine F1 Team",
-        "q1": "1:35.718",
-        "q2": "1:34.559",
-        "q3": "1:35.105"
+        "driver": "Lewis Hamilton",
+        "team": "Ferrari",
+        "q1": "",
+        "q2": "",
+        "q3": ""
       },
       {
         "position": 10,
-        "driver": "Franco Colapinto",
-        "team": "Alpine F1 Team",
-        "q1": "1:35.930",
-        "q2": "1:34.982",
-        "q3": "1:35.314"
+        "driver": "Liam Lawson",
+        "team": "RB F1 Team",
+        "q1": "",
+        "q2": "",
+        "q3": ""
       }
     ]
   },
   "last_sprint": null,
   "next_race_sessions": {
-    "race_name": "Qatar Grand Prix",
-    "round": "22",
-    "circuit": "Lusail International Circuit",
+    "race_name": "Abu Dhabi Grand Prix",
+    "round": "23",
+    "circuit": "Yas Marina Circuit",
     "sessions": [
       {
         "name": "Practice 1",
-        "datetime": "2026-11-27T13:30:00Z"
+        "datetime": "2026-12-04T09:30:00Z"
       },
       {
         "name": "Practice 2",
-        "datetime": "2026-11-27T17:00:00Z"
+        "datetime": "2026-12-04T13:00:00Z"
       },
       {
         "name": "Practice 3",
-        "datetime": "2026-11-28T14:30:00Z"
+        "datetime": "2026-12-05T10:30:00Z"
       },
       {
         "name": "Qualifying",
-        "datetime": "2026-11-28T18:00:00Z"
+        "datetime": "2026-12-05T14:00:00Z"
       },
       {
         "name": "Race",
-        "datetime": "2026-11-29T16:00:00Z"
+        "datetime": "2026-12-06T13:00:00Z"
       }
     ]
   }

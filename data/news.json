@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-11-29T12:52:34Z",
+  "generated_at": "2026-11-29T21:05:30Z",
   "items": [
+    {
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "summary": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - F1",
+      "category": "f1",
+      "published": "2026-11-29T20:50:07Z"
+    },
+    {
+      "title": "What more could Russell have done? Driver ratings",
+      "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the Qatar Grand Prix.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - F1",
+      "category": "f1",
+      "published": "2026-11-29T20:36:52Z"
+    },
+    {
+      "title": "France win Nations Championship after remarkable late drama",
+      "summary": "France win the Nations Championship in an all-time classic game against South Africa, with Theo Attissogbe scoring a try in the closing seconds of the match to break Sprinboks hearts.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw62p9rn2qy2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-29T19:48:07Z"
+    },
+    {
+      "title": "France score sensational last-gasp try to win Nations Championship",
+      "summary": "A South Africa victory in the final of the Nations Championship looks imminent until Theo Attissogbe scores one of the most dramatic tries of all time, earning France the title in the dying embers of…",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-29T19:43:40Z"
+    },
+    {
+      "title": "France beat Springboks to win Nations Championship in all-time classic",
+      "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-29T19:20:51Z"
+    },
+    {
+      "title": "Attissogbe the hero as France beat Boks in thriller",
+      "summary": "Theo Attissogbe's try with the clock in the red saw France become the first Nations Championship winners, as Les Bleus beat South Africa in a game for the ages.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1129/1601064-attissogbe-the-hero-as-france-beat-boks-in-thriller/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-11-29T19:12:41Z"
+    },
+    {
+      "title": "Antonelli wins in Qatar despite offering victory to Russell",
+      "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - F1",
+      "category": "f1",
+      "published": "2026-11-29T18:40:36Z"
+    },
+    {
+      "title": "Townsend criticises Scotland's lack of effort and physicality",
+      "summary": "Scotland head coach Gregor Townsend bemoans his side's lack of physicality as they finish their Nations Championship campaign with a drab defeat by Argentina at Twickenham.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-29T17:53:16Z"
+    },
+    {
+      "title": "Nations Championship: France v South Africa latest",
+      "summary": "Nations Championship: France v South Africa latest",
+      "url": "https://www.rte.ie/sport/results/rugby/world-rugby-nations-championship/27310/fixtures/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-11-29T16:33:09Z"
+    },
+    {
+      "title": "Scotland well beaten by Argentina in Nations Championship",
+      "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-29T16:08:55Z"
+    },
+    {
+      "title": "Scotland fail to show up at near empty Twickenham",
+      "summary": "Scotland's year ended with a lifeless 34-26 defeat by Argentina in a Nations Championship clash played in front of large numbers of empty seats at Allianz Stadium.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1129/1601065-scotland-fail-to-show-up-at-near-empty-twickenham/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-11-29T15:35:27Z"
+    },
+    {
+      "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
+      "summary": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-29T15:27:23Z"
+    },
     {
       "title": "Wales start to bring back feelgood factor in 2026",
       "summary": "Another year completed for the Welsh men's rugby team who won five Tests out of 12 in 2026.",
@@ -48,22 +144,6 @@
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
       "published": "2026-11-28T21:27:40Z"
-    },
-    {
-      "title": "F1: Chequered Flag",
-      "summary": "With Mercedes dominating the practice sessions in Qatar, who would take pole?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqfq4x?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-11-28T20:25:00Z"
-    },
-    {
-      "title": "Wales create ‘own buzz’ in front of empty seats",
-      "summary": "Wales' final fixture of 2026 - against Japan - came in front of a sprase crowd inside the Allianz Stadium.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62pn9vnqygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-28T20:16:24Z"
     },
     {
       "title": "Rugby Union Weekly",
@@ -226,14 +306,6 @@
       "published": "2026-11-27T22:06:44Z"
     },
     {
-      "title": "Mercedes set pace in eventful Qatar second practice",
-      "summary": "World champion Kimi Antonelli sets the pace ahead of Mercedes team-mate George Russell in a disrupted second practice at the Qatar Grand Prix.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-11-27T19:50:06Z"
-    },
-    {
       "title": "Nations Championship recap: Ireland 38-14 Australia",
       "summary": "The action as it happened from the Nations Championship 'third-place final' between Ireland and Australia",
       "url": "https://www.rte.ie/sport/rugby/2026/1127/1600956-nations-championship-ireland-v-australia-updates/",
@@ -250,28 +322,12 @@
       "published": "2026-11-27T19:31:00Z"
     },
     {
-      "title": "How to follow Qatar Grand Prix on the BBC",
-      "summary": "All the key BBC coverage details for the Qatar Grand Prix, which takes place from 27 to 29 November.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cjzx912pyekdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-11-27T19:05:27Z"
-    },
-    {
       "title": "Decline of deities - the long game the All Blacks cannot afford to lose",
       "summary": "Statistically, this generation of All Blacks is the weakest in decades. How has a sporting shorthand for success slipped so far?",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmkgkl7de60go?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
       "published": "2026-11-27T18:42:05Z"
-    },
-    {
-      "title": "Scotland make 11 changes for Argentina game",
-      "summary": "Scotland head coach Gregor Townsend makes 11 changes to his starting XV for Sunday's Nations Championship closer against Argentina at Twickenham.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwkgmdpdd25zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-27T12:15:11Z"
     },
     {
       "title": "Lenihan: Farrell will want to keep the boot on the throat",
@@ -386,14 +442,6 @@
       "published": "2026-11-26T08:21:52Z"
     },
     {
-      "title": "Rugby Union Weekly",
-      "summary": "Siya Kolisi, Dave Rennie, Fin Smith and Eddie Jones are all on this bumper preview pod!",
-      "url": "https://www.bbc.co.uk/sounds/play/p0ppynxc?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-26T01:00:00Z"
-    },
-    {
       "title": "Farrell confirms Crowley returned to Irish camp last week",
       "summary": "Jack Crowley spent time in Ireland camp last week as he continues to recover from a long-term vascular injury.",
       "url": "https://www.rte.ie/sport/rugby/2026/1125/1600686-farrell-confirms-crowley-returned-to-irish-camp-last-week/",
@@ -432,54 +480,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-11-25T15:09:14Z"
-    },
-    {
-      "title": "Composure, accuracy, and how Ireland beat the Springboks",
-      "summary": "Neil Treacy is joined by Johne Murphy and Greg McWilliams as we break down how Ireland produced their best performance of the season to beat South Africa 20-17 at Aviva Stadium.",
-      "url": "https://www.rte.ie/sport/rugby/2026/1125/1600585-composure-accuracy-and-how-ireland-beat-the-springboks/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-25T10:40:52Z"
-    },
-    {
-      "title": "How Fin Smith's carrying is giving England an extra dimension",
-      "summary": "Fin Smith is only 5ft 10in tall and less than 14 stone, but the fly-half has become one of England's most prolific ball carriers.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckr5gvr5yz24o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-25T07:51:31Z"
-    },
-    {
-      "title": "Ireland's Sheehan hit with a two-week suspension",
-      "summary": "Ireland captain Dan Sheehan will miss Ireland's Nations Championship play-off with Australia on Friday after he was handed a two-week ban for his red-card offence during Ireland's 20-17 victory over S…",
-      "url": "https://www.rte.ie/sport/rugby/2026/1124/1600507-irelands-sheehan-hit-with-a-two-week-suspension/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-24T17:13:46Z"
-    },
-    {
-      "title": "Prendergast: 'I'd like to think I've thick enough skin'",
-      "summary": "In the long list of improvements Ireland have made between their last two games against the Springboks, the most important one is the value of composure.",
-      "url": "https://www.rte.ie/sport/rugby/2026/1124/1600497-prendergast-id-like-to-think-ive-thick-enough-skin/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-24T16:28:47Z"
-    },
-    {
-      "title": "A world-class winger - Louis Rees-Zammit 2.0",
-      "summary": "Wales wing Louis Rees-Zammit may not have made the cut in American football, but his gridiron crucible has seen him reformed as an improved version on his rugby union return.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3n0lgxrwn4qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-24T16:18:40Z"
-    },
-    {
-      "title": "Former Ireland Under-20 player Byrne signs AFL contract",
-      "summary": "Former Ireland Under-20 Irish rugby international and Dublin minor footballer Noah Byrne has signed a rookie contract with AFL side Brisbane Lions.",
-      "url": "https://www.rte.ie/sport/other-sport/2026/1124/1600470-former-ireland-under-20-player-byrne-signs-afl-contract/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-24T13:42:03Z"
     }
   ]
 }

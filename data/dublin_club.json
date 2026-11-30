@@ -941,15 +941,6 @@
   "fixtures": [
     {
       "date": "2026-12-04T00:00:00+01:00",
-      "home": "St. Mary’s College RFC A",
-      "away": "BW Rangers A",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster School Youth Boys U13 Prem",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-04T00:00:00+01:00",
       "home": "Balbriggan",
       "away": "SMTC",
       "home_score": null,
@@ -1036,6 +1027,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth Boys U13 Div 3",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-06T12:00:00+01:00",
+      "home": "St. Mary’s College RFC A",
+      "away": "BW Rangers A",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth Boys U13 Prem",
       "involves_smc": false
     },
     {
@@ -1651,5 +1651,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-11-30T02:49:39+00:00"
+  "fetched_at": "2026-11-30T12:49:30+00:00"
 }

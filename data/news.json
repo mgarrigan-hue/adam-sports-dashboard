@@ -1,6 +1,70 @@
 {
-  "generated_at": "2026-11-30T02:49:45Z",
+  "generated_at": "2026-11-30T12:49:36Z",
   "items": [
+    {
+      "title": "Barrett named World Rugby's Men's Player of the ⁠Year",
+      "summary": "New Zealand centre Jordie Barrett has been named World Rugby's Men's Player of the ⁠Year, becoming the seventh All Black to claim the award.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1130/1601139-barrett-named-world-rugbys-mens-player-of-the-year/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-11-30T11:12:36Z"
+    },
+    {
+      "title": "Jordie Barrett named world player of the year",
+      "summary": "New Zealand centre Jordie Barrett is named World Rugby's men's 15s player of the year.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-30T11:03:16Z"
+    },
+    {
+      "title": "Flaky Scotland bookend year with soft moments",
+      "summary": "Scotland are experiencing an inescapable feeling of running to stand still, writes Tom English.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqm2j7lr1jpdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-30T08:54:43Z"
+    },
+    {
+      "title": "Farrell eyes big 2027 after 'great year for growth'",
+      "summary": "Ireland head coach Andy Farrell challenges his team to come back ready for a big 2027 after ending a \"great year for growth\" with an impressive autumn campaign.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62pl440e60o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-30T08:06:46Z"
+    },
+    {
+      "title": "Flop or fly? How did Nations Championship fare in debut year?",
+      "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-30T07:52:13Z"
+    },
+    {
+      "title": "Barbarians player who sexually assaulted three women deported",
+      "summary": "Api Ratuniyarawa was deported earlier this year after being jailed for sexually assaulting three women in a bar.",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50ed1e6k3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-30T06:01:04Z"
+    },
+    {
+      "title": "How captain Lake has led Wales through tough times",
+      "summary": "A leader on the field and the pubic face off it, Dewi Lake is among the most influential players of Wales' improved 2026.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5vg24y10mkro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-30T05:06:35Z"
+    },
+    {
+      "title": "The Chequered Flag Podcast",
+      "summary": "Harry Benjamin, Abbi Pulling and Andrew Benson analyse how the Qatar GP unfolded",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032wf2?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - F1",
+      "category": "f1",
+      "published": "2026-11-29T23:00:00Z"
+    },
     {
       "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
       "summary": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
@@ -10,7 +74,7 @@
       "published": "2026-11-29T21:39:57Z"
     },
     {
-      "title": "Rugby Union Weekly",
+      "title": "Rugby Union Weekly: Are France now the world's best?",
       "summary": "Ashy and Chris react to France beating South Africa in the Nations Championship final.",
       "url": "https://www.bbc.co.uk/sounds/play/p0pqk2jx?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport - Rugby Union",
@@ -24,14 +88,6 @@
       "source": "BBC Sport - F1",
       "category": "f1",
       "published": "2026-11-29T20:50:07Z"
-    },
-    {
-      "title": "F1: Chequered Flag",
-      "summary": "Could anyone stop the dominant Mercedes at the Qatar GP?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqk02g?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-11-29T20:40:00Z"
     },
     {
       "title": "What more could Russell have done? Driver ratings",
@@ -90,14 +146,6 @@
       "published": "2026-11-29T17:53:16Z"
     },
     {
-      "title": "Nations Championship: France v South Africa latest",
-      "summary": "Nations Championship: France v South Africa latest",
-      "url": "https://www.rte.ie/sport/results/rugby/world-rugby-nations-championship/27310/fixtures/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-29T16:33:09Z"
-    },
-    {
       "title": "Scotland well beaten by Argentina in Nations Championship",
       "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
@@ -120,6 +168,22 @@
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
       "published": "2026-11-29T15:27:23Z"
+    },
+    {
+      "title": "Improved Ireland still have room to grow as RWC nears",
+      "summary": "As Andy Farrell closes the book on 2026, the Ireland head coach will be pleased with the way his side are trending.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1129/1601057-improved-ireland-still-have-room-to-grow-as-rwc-nears/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-11-29T14:16:34Z"
+    },
+    {
+      "title": "Prendergast: 'I can get a whole lot better'",
+      "summary": "While Andy Farrell believes Sam Prendergast took a \"step in the right direction\" during the Nations Championship this month, the man himself insists he still has room to get \"a whole lot better\".",
+      "url": "https://www.rte.ie/sport/rugby/2026/1129/1601055-prendergast-i-can-get-a-whole-lot-better/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-11-29T12:38:34Z"
     },
     {
       "title": "Wales start to bring back feelgood factor in 2026",
@@ -168,6 +232,14 @@
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
       "published": "2026-11-28T21:27:40Z"
+    },
+    {
+      "title": "Rugby Union Weekly",
+      "summary": "Reaction from the Allianz as England are defeated by a dominant New Zealand.",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqfp1g?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-11-28T20:06:00Z"
     },
     {
       "title": "Russell beats champion Antonelli to Qatar pole",
@@ -306,14 +378,6 @@
       "published": "2026-11-27T22:19:04Z"
     },
     {
-      "title": "Five-try Ireland beat Australia in autumn finale",
-      "summary": "Ireland secure a fifth-place finish in the inaugural Nations Championship thanks to a 38-14 victory over Australia in London.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987l0ej11mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-27T22:17:45Z"
-    },
-    {
       "title": "Ireland recover from slow start to fend off Wallabies",
       "summary": "Ireland will head into a World Cup year in good health after they made it a clean sweep for their Nations championship November.",
       "url": "https://www.rte.ie/sport/rugby/2026/1127/1600926-ireland-recover-from-slow-start-to-fend-off-wallabies/",
@@ -338,28 +402,12 @@
       "published": "2026-11-27T19:31:00Z"
     },
     {
-      "title": "Decline of deities - the long game the All Blacks cannot afford to lose",
-      "summary": "Statistically, this generation of All Blacks is the weakest in decades. How has a sporting shorthand for success slipped so far?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmkgkl7de60go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-27T18:42:05Z"
-    },
-    {
       "title": "Lenihan: Farrell will want to keep the boot on the throat",
       "summary": "Donal Lenihan expects Ireland to finish their Nations Championship campaign on a high with a victory against Australia later.",
       "url": "https://www.rte.ie/sport/rugby/2026/1127/1600870-lenihan-farrell-will-want-to-keep-the-boot-on-the-throat/",
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-11-27T09:51:09Z"
-    },
-    {
-      "title": "No post-match drug testing in South Africa v New Zealand series",
-      "summary": "No post-match samples was taken from South Africa and New Zealand players during their four-Test series earlier this year.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c69309lz275wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-26T21:20:37Z"
     },
     {
       "title": "Former rugby broadcaster Starmer-Smith dies aged 81",
@@ -418,14 +466,6 @@
       "published": "2026-11-26T16:10:58Z"
     },
     {
-      "title": "Former England scrum-half and commentator Starmer-Smith dies aged 81",
-      "summary": "Former England international and rugby union commentator Nigel Starmer-Smith dies aged 81.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6rrg20xdq2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-26T15:26:24Z"
-    },
-    {
       "title": "Moore: 'Inconsistent' Wallabies can still contend at RWC",
       "summary": "Former Australia captain Stephen Moore believes time is still on the Wallabies' side to be contenders for the Rugby World Cup on home soil next year.",
       "url": "https://www.rte.ie/sport/rugby/2026/1126/1600775-moore-inconsistent-wallabies-can-still-contend-at-rwc/",
@@ -434,52 +474,12 @@
       "published": "2026-11-26T13:56:49Z"
     },
     {
-      "title": "440 players, three days, one venue - the Nations Championship logistics logjam",
-      "summary": "The unprecedented demands of Nations Championship finals weekend have been met by meticulous planning.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6wy4kmjggr9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-26T10:28:10Z"
-    },
-    {
       "title": "Bearman to continue with Haas in 2027",
       "summary": "Britain's Oliver Bearman will continue to race for the Haas team in Formula 1 in 2027.",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cqx2wxyk7343o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport - F1",
       "category": "f1",
       "published": "2026-11-26T09:30:22Z"
-    },
-    {
-      "title": "Andrew Benson Q&A: Send us your questions",
-      "summary": "Our F1 correspondent Andrew Benson is doing a weekly Q&A this season, so get your questions in now.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-11-26T08:21:52Z"
-    },
-    {
-      "title": "Farrell confirms Crowley returned to Irish camp last week",
-      "summary": "Jack Crowley spent time in Ireland camp last week as he continues to recover from a long-term vascular injury.",
-      "url": "https://www.rte.ie/sport/rugby/2026/1125/1600686-farrell-confirms-crowley-returned-to-irish-camp-last-week/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-25T19:29:01Z"
-    },
-    {
-      "title": "Farrell questions severity of Sheehan punishment",
-      "summary": "Andy Farrell believes Dan Sheehan's suspension merited a lighter punishment but has come to terms with the absence of his stand-in captain for Friday night's Nations Championship finale against Austra…",
-      "url": "https://www.rte.ie/sport/rugby/2026/1125/1600682-farrell-questions-severity-of-sheehan-punishment/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-25T19:25:45Z"
-    },
-    {
-      "title": "Williams exceeded F1 cost cap by £627,000",
-      "summary": "Williams \"unintentially\" broke Formula 1's cost cap during the 2025 season, governing body the FIA finds.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxj05mv79z0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-11-25T17:37:34Z"
     }
   ]
 }

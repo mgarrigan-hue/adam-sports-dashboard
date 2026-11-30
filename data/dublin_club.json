@@ -941,15 +941,6 @@
   "fixtures": [
     {
       "date": "2026-12-04T00:00:00+01:00",
-      "home": "Kilkenny",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-04T00:00:00+01:00",
       "home": "St. Mary’s College RFC A",
       "away": "BW Rangers A",
       "home_score": null,
@@ -982,6 +973,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Leinster Girls U14 Div 3",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-05T12:00:00+01:00",
+      "home": "Kilkenny",
+      "away": "De La Marys",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Div 2",
       "involves_smc": false
     },
     {
@@ -1030,15 +1030,6 @@
       "involves_smc": false
     },
     {
-      "date": "2026-12-06T00:00:00+01:00",
-      "home": "SMT Bulls",
-      "away": "South Dublin Mountain Lions",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Boys School Youth U16 Grading B",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-06T10:00:00+01:00",
       "home": "Clane",
       "away": "St. Mary’s College RFC B",
@@ -1054,6 +1045,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Women's Leinster League Div 5",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-06T13:30:00+01:00",
+      "home": "SMT Bulls",
+      "away": "South Dublin Mountain Lions",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Boys School Youth U16 Grading B",
       "involves_smc": false
     },
     {
@@ -1076,20 +1076,20 @@
     },
     {
       "date": "2026-12-11T00:00:00+01:00",
-      "home": "Greystones RFC",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-11T00:00:00+01:00",
       "home": "Arbo Rugby",
       "away": "De La Marys",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster Girls U14 Div 3",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-12T10:30:00+01:00",
+      "home": "Greystones RFC",
+      "away": "De La Marys",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Div 2",
       "involves_smc": false
     },
     {
@@ -1099,6 +1099,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Energia All-Ireland League 1A 26/27",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-13T00:00:00+01:00",
+      "home": "Donnybrook Babas",
+      "away": "SMT Bulls",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Boys School Youth U16 Grading B",
       "involves_smc": false
     },
     {
@@ -1162,15 +1171,6 @@
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth Boys U13 Div 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-20T00:00:00+01:00",
-      "home": "Donnybrook Babas",
-      "away": "SMT Bulls",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Boys School Youth U16 Grading B",
       "involves_smc": false
     },
     {
@@ -1651,5 +1651,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-11-29T21:05:23+00:00"
+  "fetched_at": "2026-11-30T02:49:39+00:00"
 }

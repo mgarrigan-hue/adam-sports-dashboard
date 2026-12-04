@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-03T18:58:47Z",
+  "generated_at": "2026-12-04T09:52:24Z",
   "items": [
+    {
+      "title": "F1: Chequered Flag",
+      "summary": "Lewis Hamilton on his rivalry with Charles Leclerc and what comes next at Ferrari.",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prcxf2?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - F1",
+      "category": "f1",
+      "published": "2026-12-03T22:51:00Z"
+    },
     {
       "title": "Investment 'enhances' Gloucester's spending power - Brown",
       "summary": "Gloucester secure \"significant\" investment from businessman Duncan Bucknell, who joins the club's board.",
@@ -64,6 +72,14 @@
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
       "published": "2026-12-03T11:35:45Z"
+    },
+    {
+      "title": "United Rugby Championship Round 6: All You Need to Know",
+      "summary": "After a five-week gap, the BKT United Rugby Championship is back, with the Irish provinces facing into 10 weeks of back to back rugby between now and the Six Nations.",
+      "url": "https://www.rte.ie/sport/united-rugby-championship/2026/1203/1601567-united-rugby-championship-round-6-all-you-need-to-know/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-12-03T11:31:46Z"
     },
     {
       "title": "How to follow Abu Dhabi Grand Prix on the BBC",
@@ -464,22 +480,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-11-28T18:38:42Z"
-    },
-    {
-      "title": "Wales 40-10 Japan - highlights",
-      "summary": "Watch the best of the action as Wales round off their Nations Championship campaign with a 40-10 win against Japan.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-11-28T15:53:51Z"
-    },
-    {
-      "title": "Wales finish Nations Championship with big win over Japan",
-      "summary": "Wales wrapped up their autumn campaign with a six-try 40-10 Nations Championship victory over Japan.",
-      "url": "https://www.rte.ie/sport/rugby/2026/1128/1601008-wales-finish-nations-championship-with-big-win-over-japan/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-11-28T15:38:45Z"
     }
   ]
 }

@@ -949,21 +949,21 @@
       "involves_smc": false
     },
     {
+      "date": "2026-12-05T00:00:00+01:00",
+      "home": "Kilkenny",
+      "away": "De La Marys",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Div 2",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-05T11:00:00+01:00",
       "home": "De La Marys",
       "away": "Rugby Rebels",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster Girls U14 Div 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-05T12:00:00+01:00",
-      "home": "Kilkenny",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
       "involves_smc": false
     },
     {
@@ -1093,15 +1093,6 @@
       "involves_smc": false
     },
     {
-      "date": "2026-12-13T00:00:00+01:00",
-      "home": "Donnybrook Babas",
-      "away": "SMT Bulls",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Boys School Youth U16 Grading B",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-13T09:00:00+01:00",
       "home": "Clontarf FC B",
       "away": "St. Mary’s College RFC B",
@@ -1225,6 +1216,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Energia All-Ireland League 1A 26/27",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-01-10T00:00:00+01:00",
+      "home": "Donnybrook Babas",
+      "away": "SMT Bulls",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Boys School Youth U16 Grading B",
       "involves_smc": false
     },
     {
@@ -1642,5 +1642,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-12-04T09:52:17+00:00"
+  "fetched_at": "2026-12-04T18:37:17+00:00"
 }

@@ -2,6 +2,33 @@
   "club": "St Mary's College RFC",
   "results": [
     {
+      "date": "2026-12-05T16:00:00+01:00",
+      "home": "Bective Rangers 3",
+      "away": "St. Mary’s College RFC 5",
+      "home_score": 34,
+      "away_score": 12,
+      "competition": "Metro League - Division 7",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-05T14:30:00+01:00",
+      "home": "Old Belvedere RFC",
+      "away": "St. Mary’s College RFC",
+      "home_score": 25,
+      "away_score": 27,
+      "competition": "Energia All-Ireland League 1A 26/27",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-05T12:30:00+01:00",
+      "home": "Old Belvedere RFC 3",
+      "away": "St. Mary’s College RFC 3",
+      "home_score": 35,
+      "away_score": 29,
+      "competition": "Metro League - Division 3",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-04T20:00:00+01:00",
       "home": "Dublin University FC 2",
       "away": "St. Mary’s College RFC 2",
@@ -967,48 +994,12 @@
       "involves_smc": false
     },
     {
-      "date": "2026-12-05T12:30:00+01:00",
-      "home": "Old Belvedere RFC 3",
-      "away": "St. Mary’s College RFC 3",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Metro League - Division 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-05T14:00:00+01:00",
-      "home": "Greystones RFC 4",
-      "away": "St. Mary’s College RFC 4",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Metro League - Division 6",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-05T14:00:00+01:00",
       "home": "Railway Union RFC 2",
       "away": "St. Mary’s College RFC 6",
       "home_score": null,
       "away_score": null,
       "competition": "Metro League - Division 12",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-05T14:30:00+01:00",
-      "home": "Old Belvedere RFC",
-      "away": "St. Mary’s College RFC",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Energia All-Ireland League 1A 26/27",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-05T15:30:00+01:00",
-      "home": "Bective Rangers 3",
-      "away": "St. Mary’s College RFC 5",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Metro League - Division 7",
       "involves_smc": false
     },
     {
@@ -1642,5 +1633,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-12-05T09:40:35+00:00"
+  "fetched_at": "2026-12-05T18:34:47+00:00"
 }

@@ -2,6 +2,42 @@
   "club": "St Mary's College RFC",
   "results": [
     {
+      "date": "2026-12-06T14:00:00+01:00",
+      "home": "Galway Corinthians U20",
+      "away": "St. Mary’s College RFC U20",
+      "home_score": 7,
+      "away_score": 26,
+      "competition": "JP Fanagan (U20) - Premier 1",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-06T13:00:00+01:00",
+      "home": "Dundalk",
+      "away": "Three Saints",
+      "home_score": 14,
+      "away_score": 5,
+      "competition": "Women's Leinster League Div 5",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-06T12:00:00+01:00",
+      "home": "St. Mary’s College RFC A",
+      "away": "BW Rangers A",
+      "home_score": 15,
+      "away_score": 19,
+      "competition": "Leinster School Youth Boys U13 Prem",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-06T10:00:00+01:00",
+      "home": "Clane",
+      "away": "St. Mary’s College RFC B",
+      "home_score": 38,
+      "away_score": 31,
+      "competition": "Leinster School Youth Boys U13 Div 3",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-05T16:00:00+01:00",
       "home": "Bective Rangers 3",
       "away": "St. Mary’s College RFC 5",
@@ -985,48 +1021,12 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-06T10:00:00+01:00",
-      "home": "Clane",
-      "away": "St. Mary’s College RFC B",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster School Youth Boys U13 Div 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-06T12:00:00+01:00",
-      "home": "St. Mary’s College RFC A",
-      "away": "BW Rangers A",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster School Youth Boys U13 Prem",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-06T13:00:00+01:00",
-      "home": "Dundalk",
-      "away": "Three Saints",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Women's Leinster League Div 5",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-06T13:30:00+01:00",
       "home": "SMT Bulls",
       "away": "South Dublin Mountain Lions",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster Boys School Youth U16 Grading B",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-06T14:00:00+01:00",
-      "home": "Galway Corinthians U20",
-      "away": "St. Mary’s College RFC U20",
-      "home_score": null,
-      "away_score": null,
-      "competition": "JP Fanagan (U20) - Premier 1",
       "involves_smc": false
     },
     {
@@ -1624,5 +1624,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-12-06T08:27:51+00:00"
+  "fetched_at": "2026-12-06T17:22:38+00:00"
 }

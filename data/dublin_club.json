@@ -29,6 +29,15 @@
       "involves_smc": false
     },
     {
+      "date": "2026-12-05T11:00:00+01:00",
+      "home": "De La Marys",
+      "away": "Rugby Rebels",
+      "home_score": 15,
+      "away_score": 34,
+      "competition": "Leinster Girls U14 Div 3",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-04T20:00:00+01:00",
       "home": "Dublin University FC 2",
       "away": "St. Mary’s College RFC 2",
@@ -976,33 +985,6 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-05T00:00:00+01:00",
-      "home": "Kilkenny",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-05T11:00:00+01:00",
-      "home": "De La Marys",
-      "away": "Rugby Rebels",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls U14 Div 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-05T14:00:00+01:00",
-      "home": "Railway Union RFC 2",
-      "away": "St. Mary’s College RFC 6",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Metro League - Division 12",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-06T10:00:00+01:00",
       "home": "Clane",
       "away": "St. Mary’s College RFC B",
@@ -1336,6 +1318,15 @@
       "involves_smc": false
     },
     {
+      "date": "2027-01-23T00:00:00+01:00",
+      "home": "Kilkenny",
+      "away": "De La Marys",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Div 2",
+      "involves_smc": false
+    },
+    {
       "date": "2027-01-23T14:30:00+01:00",
       "home": "St. Mary’s College RFC 3",
       "away": "Naas RFC 3",
@@ -1633,5 +1624,5 @@
       "involves_smc": false
     }
   ],
-  "fetched_at": "2026-12-05T18:34:47+00:00"
+  "fetched_at": "2026-12-06T00:43:37+00:00"
 }

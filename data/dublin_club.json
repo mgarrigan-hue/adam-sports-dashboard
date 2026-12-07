@@ -1022,6 +1022,15 @@
   "fixtures": [
     {
       "date": "2026-12-11T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Boyne",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
+      "date": "2026-12-11T00:00:00+01:00",
       "home": "Arbo Rugby",
       "away": "De La Marys",
       "home_score": null,
@@ -1094,6 +1103,15 @@
     },
     {
       "date": "2026-12-18T00:00:00+01:00",
+      "home": "Ardee",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
+      "date": "2026-12-18T00:00:00+01:00",
       "home": "St. Mary’s College RFC A",
       "away": "Terenure College RFC A",
       "home_score": null,
@@ -1118,6 +1136,15 @@
       "away_score": null,
       "competition": "Leinster Girls Youth U18 Div 2",
       "involves_smc": false
+    },
+    {
+      "date": "2027-01-08T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "North Kildare A",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     },
     {
       "date": "2027-01-08T00:00:00+01:00",
@@ -1283,6 +1310,15 @@
     },
     {
       "date": "2027-01-22T00:00:00+01:00",
+      "home": "Skerries RFC",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
+      "date": "2027-01-22T00:00:00+01:00",
       "home": "Kilkenny",
       "away": "De La Marys",
       "home_score": null,
@@ -1336,6 +1372,15 @@
       "involves_smc": false
     },
     {
+      "date": "2027-01-29T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Newbridge",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
       "date": "2027-01-29T20:00:00+01:00",
       "home": "St. Mary’s College RFC 6",
       "away": "Emerald Warriors 2",
@@ -1370,6 +1415,15 @@
       "away_score": null,
       "competition": "JP Fanagan (U20) - Premier 3",
       "involves_smc": false
+    },
+    {
+      "date": "2027-02-05T00:00:00+01:00",
+      "home": "MU Barnhall RFC",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     },
     {
       "date": "2027-02-06T11:00:00+01:00",
@@ -1463,6 +1517,15 @@
     },
     {
       "date": "2027-02-19T00:00:00+01:00",
+      "home": "Boyne",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
+      "date": "2027-02-19T00:00:00+01:00",
       "home": "Portlaoise",
       "away": "De La Marys",
       "home_score": null,
@@ -1478,6 +1541,15 @@
       "away_score": null,
       "competition": "JP Fanagan (U20) - Premier 3",
       "involves_smc": false
+    },
+    {
+      "date": "2027-02-26T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Ardee",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     },
     {
       "date": "2027-02-27T14:30:00+01:00",
@@ -1523,6 +1595,15 @@
       "away_score": null,
       "competition": "JP Fanagan (U20) - Premier 3",
       "involves_smc": false
+    },
+    {
+      "date": "2027-03-05T00:00:00+01:00",
+      "home": "North Kildare A",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     },
     {
       "date": "2027-03-06T14:30:00+01:00",
@@ -1579,6 +1660,15 @@
       "involves_smc": false
     },
     {
+      "date": "2027-03-19T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Skerries RFC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
       "date": "2027-03-20T14:30:00+01:00",
       "home": "St. Mary’s College RFC",
       "away": "Cork Constitution FC",
@@ -1597,6 +1687,15 @@
       "involves_smc": false
     },
     {
+      "date": "2027-04-02T00:00:00+01:00",
+      "home": "Newbridge",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
       "date": "2027-04-03T14:30:00+01:00",
       "home": "St. Mary’s College RFC",
       "away": "Lansdowne FC",
@@ -1604,7 +1703,16 @@
       "away_score": null,
       "competition": "Energia All-Ireland League 1A 26/27",
       "involves_smc": false
+    },
+    {
+      "date": "2027-04-09T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "MU Barnhall RFC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-07T05:46:41+00:00"
+  "fetched_at": "2026-12-07T18:11:13+00:00"
 }

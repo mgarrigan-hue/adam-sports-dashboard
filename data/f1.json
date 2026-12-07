@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:30:42Z",
+  "generated_at": "2026-12-07T05:46:39Z",
   "season": "2026",
   "upcoming": [],
   "recent_results": [
@@ -248,14 +248,14 @@
       "position": "3",
       "driver": "George Russell",
       "team": "Mercedes",
-      "points": "292",
+      "points": "294",
       "wins": "3"
     },
     {
       "position": "4",
       "driver": "Lando Norris",
       "team": "McLaren",
-      "points": "286",
+      "points": "284",
       "wins": "3"
     },
     {
@@ -410,7 +410,7 @@
     {
       "position": "1",
       "team": "Mercedes",
-      "points": "734",
+      "points": "736",
       "wins": "13"
     },
     {
@@ -421,15 +421,15 @@
     },
     {
       "position": "3",
-      "team": "McLaren",
-      "points": "486",
-      "wins": "3"
-    },
-    {
-      "position": "4",
       "team": "Red Bull",
       "points": "485",
       "wins": "5"
+    },
+    {
+      "position": "4",
+      "team": "McLaren",
+      "points": "484",
+      "wins": "3"
     },
     {
       "position": "5",

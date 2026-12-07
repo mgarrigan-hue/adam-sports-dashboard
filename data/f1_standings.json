@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:30:43.845415+00:00",
+  "generated_at": "2026-12-07T05:46:40.162750+00:00",
   "source": "Jolpica F1 (Ergast successor)",
   "drivers": [
     {
@@ -26,7 +26,7 @@
       "code": "RUS",
       "nationality": "British",
       "team": "Mercedes",
-      "points": 292.0,
+      "points": 294.0,
       "wins": 3
     },
     {
@@ -35,7 +35,7 @@
       "code": "NOR",
       "nationality": "British",
       "team": "McLaren",
-      "points": 286.0,
+      "points": 284.0,
       "wins": 3
     },
     {
@@ -233,7 +233,7 @@
       "rank": 1,
       "team": "Mercedes",
       "nationality": "German",
-      "points": 734.0,
+      "points": 736.0,
       "wins": 13
     },
     {
@@ -245,17 +245,17 @@
     },
     {
       "rank": 3,
-      "team": "McLaren",
-      "nationality": "British",
-      "points": 486.0,
-      "wins": 3
-    },
-    {
-      "rank": 4,
       "team": "Red Bull",
       "nationality": "Austrian",
       "points": 485.0,
       "wins": 5
+    },
+    {
+      "rank": 4,
+      "team": "McLaren",
+      "nationality": "British",
+      "points": 484.0,
+      "wins": 3
     },
     {
       "rank": 5,

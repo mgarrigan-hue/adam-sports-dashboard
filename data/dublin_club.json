@@ -2,6 +2,24 @@
   "club": "St Mary's College RFC",
   "results": [
     {
+      "date": "2026-12-12T14:30:00+01:00",
+      "home": "St. Mary’s College RFC",
+      "away": "Ballynahinch RFC",
+      "home_score": 14,
+      "away_score": 24,
+      "competition": "Energia All-Ireland League 1A 26/27",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-12T10:30:00+01:00",
+      "home": "Greystones RFC",
+      "away": "De La Marys",
+      "home_score": 7,
+      "away_score": 12,
+      "competition": "Leinster Girls Youth U18 Div 2",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-06T14:00:00+01:00",
       "home": "Galway Corinthians U20",
       "away": "St. Mary’s College RFC U20",
@@ -1030,30 +1048,12 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-12T10:30:00+01:00",
-      "home": "Greystones RFC",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-12T12:00:00+01:00",
       "home": "Arbo Rugby",
       "away": "De La Marys",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster Girls U14 Div 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-12T14:30:00+01:00",
-      "home": "St. Mary’s College RFC",
-      "away": "Ballynahinch RFC",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Energia All-Ireland League 1A 26/27",
       "involves_smc": false
     },
     {
@@ -1705,5 +1705,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-12T07:58:35+00:00"
+  "fetched_at": "2026-12-12T23:49:34+00:00"
 }

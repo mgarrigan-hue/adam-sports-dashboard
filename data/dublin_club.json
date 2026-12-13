@@ -11,6 +11,15 @@
       "involves_smc": false
     },
     {
+      "date": "2026-12-12T12:00:00+01:00",
+      "home": "Arbo Rugby",
+      "away": "De La Marys",
+      "home_score": 10,
+      "away_score": 22,
+      "competition": "Leinster Girls U14 Div 3",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-12T10:30:00+01:00",
       "home": "Greystones RFC",
       "away": "De La Marys",
@@ -1048,15 +1057,6 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-12T12:00:00+01:00",
-      "home": "Arbo Rugby",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls U14 Div 3",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-13T09:00:00+01:00",
       "home": "Clontarf FC B",
       "away": "St. Mary’s College RFC B",
@@ -1705,5 +1705,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-12T23:49:34+00:00"
+  "fetched_at": "2026-12-13T11:15:44+00:00"
 }

@@ -2,6 +2,33 @@
   "club": "St Mary's College RFC",
   "results": [
     {
+      "date": "2026-12-13T14:00:00+01:00",
+      "home": "St. Mary’s College RFC U20",
+      "away": "MU Barnhall RFC U20",
+      "home_score": 24,
+      "away_score": 26,
+      "competition": "JP Fanagan (U20) - Premier 1",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-13T13:00:00+01:00",
+      "home": "Three Saints",
+      "away": "Co Carlow",
+      "home_score": 14,
+      "away_score": 24,
+      "competition": "Women's Leinster League Div 5",
+      "involves_smc": false
+    },
+    {
+      "date": "2026-12-13T09:00:00+01:00",
+      "home": "Clontarf FC B",
+      "away": "St. Mary’s College RFC B",
+      "home_score": 17,
+      "away_score": 47,
+      "competition": "Leinster School Youth Boys U13 Div 3",
+      "involves_smc": false
+    },
+    {
       "date": "2026-12-12T14:30:00+01:00",
       "home": "St. Mary’s College RFC",
       "away": "Ballynahinch RFC",
@@ -1057,60 +1084,6 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-13T09:00:00+01:00",
-      "home": "Clontarf FC B",
-      "away": "St. Mary’s College RFC B",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster School Youth Boys U13 Div 3",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-13T12:00:00+01:00",
-      "home": "Blackrock College RFC A",
-      "away": "St. Mary’s College RFC A",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster School Youth Boys U13 Prem",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-13T13:00:00+01:00",
-      "home": "Three Saints",
-      "away": "Co Carlow",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Women's Leinster League Div 5",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-13T13:45:00+01:00",
-      "home": "SMTC",
-      "away": "Boyne",
-      "home_score": null,
-      "away_score": null,
-      "competition": "U17 Combined League Premier 1",
-      "involves_smc": true
-    },
-    {
-      "date": "2026-12-13T14:00:00+01:00",
-      "home": "St. Mary’s College RFC U20",
-      "away": "MU Barnhall RFC U20",
-      "home_score": null,
-      "away_score": null,
-      "competition": "JP Fanagan (U20) - Premier 1",
-      "involves_smc": false
-    },
-    {
-      "date": "2026-12-13T14:00:00+01:00",
-      "home": "SMT Bulls",
-      "away": "Birr",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Boys School Youth U16 Grading B",
-      "involves_smc": false
-    },
-    {
       "date": "2026-12-18T00:00:00+01:00",
       "home": "Ardee",
       "away": "SMTC",
@@ -1705,5 +1678,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-13T11:15:44+00:00"
+  "fetched_at": "2026-12-14T02:34:48+00:00"
 }

@@ -61,7 +61,7 @@
       "away": "De La Marys",
       "home_score": 7,
       "away_score": 12,
-      "competition": "Leinster Girls Youth U18 Div 2",
+      "competition": "Leinster Girls Youth U18 Division 2",
       "involves_smc": false
     },
     {
@@ -1093,15 +1093,6 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-18T00:00:00+01:00",
-      "home": "Ardee",
-      "away": "SMTC",
-      "home_score": null,
-      "away_score": null,
-      "competition": "U17 Combined League Premier 1",
-      "involves_smc": true
-    },
-    {
       "date": "2026-12-20T12:00:00+01:00",
       "home": "St. Mary’s College RFC A",
       "away": "Terenure College RFC A",
@@ -1120,13 +1111,13 @@
       "involves_smc": false
     },
     {
-      "date": "2027-01-08T00:00:00+01:00",
-      "home": "De La Marys",
-      "away": "Navan RFC",
+      "date": "2027-01-01T00:00:00+01:00",
+      "home": "Ardee",
+      "away": "SMTC",
       "home_score": null,
       "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
-      "involves_smc": false
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     },
     {
       "date": "2027-01-08T00:00:00+01:00",
@@ -1153,6 +1144,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Metro League - Division 12",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-01-09T11:00:00+01:00",
+      "home": "De La Marys",
+      "away": "Navan RFC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Division 2",
       "involves_smc": false
     },
     {
@@ -1225,6 +1225,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth Boys U13 Div 3",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-01-16T00:00:00+01:00",
+      "home": "Kilkenny",
+      "away": "De La Marys",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Division 2",
       "involves_smc": false
     },
     {
@@ -1314,16 +1323,7 @@
       "away": "De La Marys",
       "home_score": null,
       "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
-      "involves_smc": false
-    },
-    {
-      "date": "2027-01-23T00:00:00+01:00",
-      "home": "Kilkenny",
-      "away": "De La Marys",
-      "home_score": null,
-      "away_score": null,
-      "competition": "Leinster Girls Youth U18 Div 2",
+      "competition": "Leinster Girls Youth U18 Division 2",
       "involves_smc": false
     },
     {
@@ -1396,6 +1396,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "JP Fanagan (U20) - Premier 3",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-02-05T00:00:00+01:00",
+      "home": "De La Marys",
+      "away": "Gorey",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster Girls Youth U18 Division 2",
       "involves_smc": false
     },
     {
@@ -1687,5 +1696,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-14T18:20:43+00:00"
+  "fetched_at": "2026-12-15T14:16:04+00:00"
 }

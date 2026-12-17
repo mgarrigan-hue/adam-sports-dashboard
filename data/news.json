@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:47:47Z",
+  "generated_at": "2026-12-17T22:38:29Z",
   "items": [
     {
       "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
@@ -42,8 +42,8 @@
       "published": "2026-12-17T14:32:22Z"
     },
     {
-      "title": "Smith poised to join Hearn's expanding rugby stable",
-      "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
+      "title": "Smith joins Hearn's expanding rugby stable",
+      "summary": "Northampton and England fly-half Fin Smith confirmed as the latest addition to promoter Eddie Hearn's Matchroom talent agency.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
@@ -442,14 +442,6 @@
       "published": "2026-12-11T09:54:06Z"
     },
     {
-      "title": "Rugby Union Weekly",
-      "summary": "Chris and special guests reflect on the life and career of BBC commentator Ian Robertson.",
-      "url": "https://www.bbc.co.uk/sounds/play/p0psm55n?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-10T19:56:00Z"
-    },
-    {
       "title": "Ireland women's assistant Scaysbrook to join Coventry",
       "summary": "Ireland head coach Scott Bemand is on the hunt for a new defence coach ahead of next year's Women's Six Nations, with current assistant James Scaysbrook set to return to England.",
       "url": "https://www.rte.ie/sport/rugby/2026/1210/1602515-ireland-womens-assistant-scaysbrook-to-join-coventry/",
@@ -480,6 +472,14 @@
       "source": "BBC Sport - F1",
       "category": "f1",
       "published": "2026-12-10T15:45:56Z"
+    },
+    {
+      "title": "Champions Cup Round 2: All You Need to Know",
+      "summary": "After last week's clean sweep for the Irish provinces in the URC, it's back to the Champions and Challenge Cups for Leinster, Munster, Connacht and Ulster as they look to build on their good starts.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1210/1602438-champions-cup-round-2-all-you-need-to-know/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-12-10T10:38:37Z"
     }
   ]
 }

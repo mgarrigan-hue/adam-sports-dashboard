@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:38:31Z",
+  "generated_at": "2026-12-20T15:30:20Z",
   "items": [
     {
       "title": "The team established on Zoom with play-off dreams",
@@ -72,6 +72,14 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-19T19:19:19Z"
+    },
+    {
+      "title": "Wales flanker Botham faces Six Nations fitness race",
+      "summary": "Wales and Cardiff flanker James Botham faces a race to be fit for the start of next year's Six Nations.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-12-19T18:30:46Z"
     },
     {
       "title": "Cardiff continue derby dominance against Dragons",
@@ -226,28 +234,12 @@
       "published": "2026-12-17T18:14:55Z"
     },
     {
-      "title": "Burke signs new Saracens contract",
-      "summary": "Scotland international Fergus Burke signs a new two-year contract with Saracens.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y11pdqxngo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-17T17:42:16Z"
-    },
-    {
       "title": "Cullen not keen on sending out-halves on loan to Munster",
       "summary": "Leinster head coach Leo Cullen has poured cold water over the notion that any of his out-halves will be making a short-term switch to Munster to aid their shortage at 10.",
       "url": "https://www.rte.ie/sport/rugby/2026/1217/1603296-cullen-not-keen-on-sending-out-halves-on-loan-to-munster/",
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-17T17:33:25Z"
-    },
-    {
-      "title": "Harlequins bring in three internationals",
-      "summary": "Harlequins sign props Sophie McDonald and Xoliswa Khuzwayo along with dual-code outside back Linneke Gevers.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq0mddl3l10ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-17T15:24:55Z"
     },
     {
       "title": "Sheehan back at hooker as provinces name URC teams",
@@ -274,14 +266,6 @@
       "published": "2026-12-17T11:55:07Z"
     },
     {
-      "title": "Allianz Stadium to stage more events to boost revenue",
-      "summary": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-17T10:52:11Z"
-    },
-    {
       "title": "United Rugby Championship Round 7: All You Need to Know",
       "summary": "We're now exactly one third of the way through the BKT United Rugby Championship regular season, and with three consecutive weeks of league action to come over Christmas and New Year to bring us to th…",
       "url": "https://www.rte.ie/sport/united-rugby-championship/2026/1217/1603227-united-rugby-championship-round-7-all-you-need-to-know/",
@@ -296,14 +280,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-17T09:58:39Z"
-    },
-    {
-      "title": "Welsh teams 'not a serious option' to join Prem",
-      "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-16T18:28:51Z"
     },
     {
       "title": "Inside Dragons: Welsh rugby's great contradiction",
@@ -480,6 +456,30 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-12T19:49:56Z"
+    },
+    {
+      "title": "Sloppy Leinster stunned by second half Shark attack",
+      "summary": "After three years away, Leinster's Champions Cup return to Laya Arena was one they will want to forget in a hurry.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1212/1602673-sloppy-leinster-stunned-by-second-half-shark-attack/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-12-12T19:33:37Z"
+    },
+    {
+      "title": "Champions Cup: Leinster 31-34 Sale recap",
+      "summary": "Leinster made their long awaited return to the Laya Arena, but it wasn't a happy one as they were beaten by Sale Sharks in the thrilling encounter. Here's how it happened.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1212/1602705-champions-cup-leinster-v-sale-updates/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-12-12T17:06:58Z"
+    },
+    {
+      "title": "Ulster make it two wins from two in the Challenge Cup",
+      "summary": "Ulster eased to a 29-14 victory over Bayonne 29-14 in their Challenge Cup fixture at Affidea Stadium.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1212/1602702-ulster-make-it-two-wins-from-two-in-the-challenge-cup/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-12-12T15:50:41Z"
     }
   ]
 }

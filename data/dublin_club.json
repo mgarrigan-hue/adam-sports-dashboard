@@ -1166,8 +1166,8 @@
     },
     {
       "date": "2027-01-10T00:00:00+01:00",
-      "home": "Greystones RFC A",
-      "away": "St. Mary’s College RFC",
+      "home": "St. Mary’s College RFC",
+      "away": "Clontarf FC",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth U14 Premier",
@@ -1346,7 +1346,7 @@
     },
     {
       "date": "2027-01-24T00:00:00+01:00",
-      "home": "Clontarf FC",
+      "home": "Lansdowne FC",
       "away": "St. Mary’s College RFC",
       "home_score": null,
       "away_score": null,
@@ -1419,7 +1419,7 @@
     {
       "date": "2027-01-31T00:00:00+01:00",
       "home": "St. Mary’s College RFC",
-      "away": "Malahide RFC A",
+      "away": "Newbridge",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth U14 Premier",
@@ -1517,7 +1517,7 @@
     },
     {
       "date": "2027-02-14T00:00:00+01:00",
-      "home": "Bective Rangers",
+      "home": "Greystones RFC A",
       "away": "St. Mary’s College RFC",
       "home_score": null,
       "away_score": null,
@@ -1567,6 +1567,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Leinster Girls U14 Div 3",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-02-21T00:00:00+01:00",
+      "home": "St. Mary’s College RFC",
+      "away": "Naas RFC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth U14 Premier",
       "involves_smc": false
     },
     {
@@ -1661,8 +1670,8 @@
     },
     {
       "date": "2027-03-07T00:00:00+01:00",
-      "home": "St. Mary’s College RFC",
-      "away": "Lansdowne FC",
+      "home": "Malahide RFC A",
+      "away": "St. Mary’s College RFC",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth U14 Premier",
@@ -1689,7 +1698,7 @@
     {
       "date": "2027-03-14T00:00:00+01:00",
       "home": "St. Mary’s College RFC",
-      "away": "Newbridge",
+      "away": "Bective Rangers",
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth U14 Premier",
@@ -1759,5 +1768,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-21T08:24:22+00:00"
+  "fetched_at": "2026-12-21T18:03:39+00:00"
 }

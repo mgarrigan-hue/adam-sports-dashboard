@@ -1103,6 +1103,15 @@
     },
     {
       "date": "2027-01-08T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Clontarf FC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
+      "involves_smc": true
+    },
+    {
+      "date": "2027-01-08T00:00:00+01:00",
       "home": "Suttonians",
       "away": "St. Mary’s College RFC B",
       "home_score": null,
@@ -1208,6 +1217,15 @@
       "away_score": null,
       "competition": "Metro League - Division 3",
       "involves_smc": false
+    },
+    {
+      "date": "2027-01-15T00:00:00+01:00",
+      "home": "MU Barnhall RFC",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
+      "involves_smc": true
     },
     {
       "date": "2027-01-15T00:00:00+01:00",
@@ -1373,6 +1391,15 @@
     },
     {
       "date": "2027-01-24T14:30:00+01:00",
+      "home": "St. Mary’s College RFC U20",
+      "away": "Clontarf FC U20",
+      "home_score": null,
+      "away_score": null,
+      "competition": "JP Fanagan (U20) - Premier 1",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-01-24T14:30:00+01:00",
       "home": "Coolmine U20",
       "away": "St. Mary’s College RFC U20 2",
       "home_score": null,
@@ -1387,6 +1414,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
+      "date": "2027-01-29T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Ratoath",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
       "involves_smc": true
     },
     {
@@ -1427,6 +1463,15 @@
     },
     {
       "date": "2027-01-31T14:30:00+01:00",
+      "home": "St. Mary’s College RFC U20",
+      "away": "Old Belvedere RFC U20",
+      "home_score": null,
+      "away_score": null,
+      "competition": "JP Fanagan (U20) - Premier 1",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-01-31T14:30:00+01:00",
       "home": "St. Mary’s College RFC U20 2",
       "away": "Wicklow RFC U20",
       "home_score": null,
@@ -1450,6 +1495,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
+    },
+    {
+      "date": "2027-02-05T00:00:00+01:00",
+      "home": "Seapoint",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
       "involves_smc": true
     },
     {
@@ -1507,6 +1561,15 @@
       "involves_smc": false
     },
     {
+      "date": "2027-02-12T00:00:00+01:00",
+      "home": "Clontarf FC",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
+      "involves_smc": true
+    },
+    {
       "date": "2027-02-13T12:00:00+01:00",
       "home": "St. Mary’s College RFC 4",
       "away": "Tullamore 3",
@@ -1544,6 +1607,15 @@
     },
     {
       "date": "2027-02-14T15:00:00+01:00",
+      "home": "St. Mary’s College RFC U20",
+      "away": "Galway Corinthians U20",
+      "home_score": null,
+      "away_score": null,
+      "competition": "JP Fanagan (U20) - Premier 1",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-02-14T15:00:00+01:00",
       "home": "St. Mary’s College RFC U20 2",
       "away": "University of Galway U20",
       "home_score": null,
@@ -1562,6 +1634,15 @@
     },
     {
       "date": "2027-02-19T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "MU Barnhall RFC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
+      "involves_smc": true
+    },
+    {
+      "date": "2027-02-19T00:00:00+01:00",
       "home": "Portlaoise",
       "away": "De La Marys",
       "home_score": null,
@@ -1576,6 +1657,15 @@
       "home_score": null,
       "away_score": null,
       "competition": "Leinster School Youth U14 Premier",
+      "involves_smc": false
+    },
+    {
+      "date": "2027-02-21T15:00:00+01:00",
+      "home": "University College Dublin Rugby U20",
+      "away": "St. Mary’s College RFC U20",
+      "home_score": null,
+      "away_score": null,
+      "competition": "JP Fanagan (U20) - Premier 1",
       "involves_smc": false
     },
     {
@@ -1687,6 +1777,15 @@
       "involves_smc": false
     },
     {
+      "date": "2027-03-12T00:00:00+01:00",
+      "home": "Ratoath",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
+      "involves_smc": true
+    },
+    {
       "date": "2027-03-13T15:00:00+01:00",
       "home": "St. Mary’s College RFC 3",
       "away": "Enniscorthy RFC 2",
@@ -1712,6 +1811,15 @@
       "away_score": null,
       "competition": "JP Fanagan (U20) - Premier 3",
       "involves_smc": false
+    },
+    {
+      "date": "2027-03-19T00:00:00+01:00",
+      "home": "SMTC",
+      "away": "Seapoint",
+      "home_score": null,
+      "away_score": null,
+      "competition": "Leinster School Youth u15 Div2",
+      "involves_smc": true
     },
     {
       "date": "2027-03-19T00:00:00+01:00",
@@ -1768,5 +1876,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-22T07:14:44+00:00"
+  "fetched_at": "2026-12-22T15:11:56+00:00"
 }

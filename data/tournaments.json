@@ -1,4 +1,22 @@
 {
-  "generated_at": "2026-12-22T20:56:39Z",
-  "tournaments": []
+  "generated_at": "2026-12-23T01:00:29Z",
+  "tournaments": [
+    {
+      "id": "six-nations-2027",
+      "label": "Six Nations 2027",
+      "emoji": "🏆",
+      "blurb": "Ireland's Championship campaign — five rounds, five weekends",
+      "start": "2027-02-06",
+      "end": "2027-03-20",
+      "lead_days": 45,
+      "recap_days": 14,
+      "fav_teams": [
+        "Ireland"
+      ],
+      "source": "espn:rugby/180659",
+      "fetched_at": null,
+      "results": [],
+      "fixtures": []
+    }
+  ]
 }

@@ -1345,7 +1345,7 @@
       "involves_smc": false
     },
     {
-      "date": "2027-01-23T00:00:00+01:00",
+      "date": "2027-01-23T11:30:00+01:00",
       "home": "Dundalk",
       "away": "De La Marys",
       "home_score": null,
@@ -1876,5 +1876,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-26T18:36:33+00:00"
+  "fetched_at": "2026-12-26T22:35:01+00:00"
 }

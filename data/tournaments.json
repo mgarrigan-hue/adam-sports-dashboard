@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:52:07Z",
+  "generated_at": "2026-12-28T00:29:51Z",
   "tournaments": [
     {
       "id": "six-nations-2027",
@@ -15,6 +15,23 @@
       ],
       "source": "espn:rugby/180659",
       "fetched_at": null,
+      "results": [],
+      "fixtures": []
+    },
+    {
+      "id": "leinster-schools-senior-cup-2027",
+      "label": "Leinster Schools Senior Cup 2027",
+      "emoji": "🎓",
+      "blurb": "The one that matters — St Mary's College road to Lansdowne Road",
+      "start": "2027-01-27",
+      "end": "2027-03-17",
+      "lead_days": 30,
+      "recap_days": 14,
+      "fav_teams": [
+        "St Mary's College"
+      ],
+      "source": "local:schools.json",
+      "fetched_at": "2026-12-28T00:29:51Z",
       "results": [],
       "fixtures": []
     }

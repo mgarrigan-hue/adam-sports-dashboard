@@ -1093,15 +1093,6 @@
   ],
   "fixtures": [
     {
-      "date": "2027-01-01T00:00:00+01:00",
-      "home": "Ardee",
-      "away": "SMTC",
-      "home_score": null,
-      "away_score": null,
-      "competition": "U17 Combined League Premier 1",
-      "involves_smc": true
-    },
-    {
       "date": "2027-01-08T00:00:00+01:00",
       "home": "Suttonians",
       "away": "St. Mary’s College RFC B",
@@ -1406,6 +1397,15 @@
       "away_score": null,
       "competition": "JP Fanagan (U20) - Premier 3",
       "involves_smc": false
+    },
+    {
+      "date": "2027-01-29T00:00:00+01:00",
+      "home": "Ardee",
+      "away": "SMTC",
+      "home_score": null,
+      "away_score": null,
+      "competition": "U17 Combined League Premier 1",
+      "involves_smc": true
     },
     {
       "date": "2027-01-29T00:00:00+01:00",
@@ -1876,5 +1876,5 @@
       "involves_smc": true
     }
   ],
-  "fetched_at": "2026-12-29T09:00:09+00:00"
+  "fetched_at": "2026-12-29T17:04:18+00:00"
 }

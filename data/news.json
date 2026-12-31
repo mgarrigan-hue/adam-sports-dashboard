@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-31T00:15:28Z",
+  "generated_at": "2026-12-31T06:59:56Z",
   "items": [
+    {
+      "title": "Rugby Union Weekly",
+      "summary": "Chris, Tom and GRO reflect on an eventful 2026 for the home nations.",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwqh8r?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-12-31T01:00:00Z"
+    },
     {
       "title": "I expected more from Scarlets squad - boss Davies",
       "summary": "Scarlets boss Nigel Davies confident that the struggling west Wales region can turn around their fortunes in the United Rugby Championship (URC).",
@@ -184,14 +192,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-27T19:29:06Z"
-    },
-    {
-      "title": "Exeter seal dramatic win over Saracens in Prem",
-      "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-27T17:58:20Z"
     },
     {
       "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",

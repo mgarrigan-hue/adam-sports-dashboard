@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:11:05Z",
+  "generated_at": "2026-12-31T21:28:32Z",
   "items": [
     {
       "title": "URC: Snyman returns as provinces name teams for derbies",
@@ -8,6 +8,22 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-31T14:44:28Z"
+    },
+    {
+      "title": "Augustus returns to face Leinster - URC team news",
+      "summary": "Ulster back row Juarno Augustus will make his first appearance since October after being named to start against Leinster in the URC on Saturday.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-12-31T14:29:36Z"
+    },
+    {
+      "title": "How the Welsh clubs line up in derbies to start 2027",
+      "summary": "The Scarlets, Dragons, Cardiff and Ospreys teams named for the Welsh derbies on 2 January in the United Rugby Championship.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrr0vlj1weo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2026-12-31T14:00:33Z"
     },
     {
       "title": "MacGinty back for Bristol's New Year's Day trip to Gloucester",
@@ -98,20 +114,20 @@
       "published": "2026-12-30T10:25:02Z"
     },
     {
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "summary": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "source": "BBC Sport - F1",
+      "category": "f1",
+      "published": "2026-12-30T06:00:00Z"
+    },
+    {
       "title": "Baloucoune out for 'number of weeks' after hand surgery",
       "summary": "Ulster have confirmed Rob Baloucoune will be out for a number of weeks after having surgery on a hand injury.",
       "url": "https://www.rte.ie/sport/rugby/2026/1229/1604271-baloucoune-out-for-number-of-weeks-after-hand-surgery/",
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-29T17:01:56Z"
-    },
-    {
-      "title": "Ulster wing Baloucoune out after hand surgery",
-      "summary": "Ulster confirm winger Rob Baloucoune will be sidelined for a number of weeks after having surgery on a hand injury.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn004ryp2n8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-29T15:10:18Z"
     },
     {
       "title": "Leinster confirm Soroka's loan deal with Scarlets",
@@ -232,14 +248,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-27T20:19:17Z"
-    },
-    {
-      "title": "Ulster beat Connacht in festive derby to extend run",
-      "summary": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-27T19:35:56Z"
     },
     {
       "title": "URC recap: Munster 24-7 Leinster",
@@ -472,14 +480,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-18T19:35:15Z"
-    },
-    {
-      "title": "The Chequered Flag Podcast",
-      "summary": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - F1",
-      "category": "f1",
-      "published": "2026-12-18T17:00:00Z"
     }
   ]
 }

@@ -1,6 +1,30 @@
 {
-  "generated_at": "2027-01-01T02:00:01Z",
+  "generated_at": "2027-01-01T09:33:47Z",
   "items": [
+    {
+      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
+      "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2027-01-01T08:54:41Z"
+    },
+    {
+      "title": "Can growing Dragons lose tag as Wales' bottom team?",
+      "summary": "Dragons aim to keep hitting milestones in their progress under Filo Tiatia in the United Rugby Championship (URC).",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cklyynjd2en6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2027-01-01T08:28:48Z"
+    },
+    {
+      "title": "United Rugby Championship Round 9: All You Need to Know",
+      "summary": "We're hitting the midpoint of the BKT United Rugby Championship regular season this weekend, with two more Irish derbies to mark the first weekend of 2027.",
+      "url": "https://www.rte.ie/sport/rugby/2026/1231/1604430-united-rugby-championship-round-9-all-you-need-to-know/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2026-12-31T15:21:14Z"
+    },
     {
       "title": "URC: Snyman returns as provinces name teams for derbies",
       "summary": "RG Snyman is set to make his return from injury off the bench in Leinster's BKT United Rugby Championship interpro with Ulster on Saturday (7.45pm).",
@@ -218,14 +242,6 @@
       "published": "2026-12-27T22:59:35Z"
     },
     {
-      "title": "Munster defeat Leinster in gruelling affair",
-      "summary": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-27T21:45:36Z"
-    },
-    {
       "title": "Munster banish ghost of Christmas past to batter Leinster",
       "summary": "Thomond Park shook like the old days as Munster ended their long wait for a home win against Leinster, as Clayton McMillan's side produced their best performance of the season for a deserved 24-7 win…",
       "url": "https://www.rte.ie/sport/rugby/2026/1227/1604100-munster-banish-ghost-of-christmas-past-to-batter-leinster/",
@@ -256,14 +272,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-27T19:29:06Z"
-    },
-    {
-      "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-      "summary": "Glasgow Warriors edge out Edinburgh by a single late score at Murrayfield as they leapfrogged their Scottish rivals in the United Rugby Championship.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-27T17:16:53Z"
     },
     {
       "title": "URC recap: Ulster 34-12 Connacht",
@@ -472,14 +480,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-18T21:46:04Z"
-    },
-    {
-      "title": "URC: Munster 10-0 Scarlets recap",
-      "summary": "Two wins for the Irish provinces to kickstart round seven of the URC",
-      "url": "https://www.rte.ie/sport/rugby/2026/1218/1603410-urc-munster-v-scarlets-live-updates/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-12-18T19:35:15Z"
     }
   ]
 }

@@ -1,8 +1,16 @@
 {
-  "generated_at": "2027-01-02T03:35:32Z",
+  "generated_at": "2027-01-02T11:01:19Z",
   "items": [
     {
-      "title": "Knight shines as Gloucester beat Bristol in snow",
+      "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+      "summary": "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport - Rugby Union",
+      "category": "rugby",
+      "published": "2027-01-02T07:31:00Z"
+    },
+    {
+      "title": "Four-try Knight shines as Gloucester beat Bristol in snow",
       "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport - Rugby Union",
@@ -16,6 +24,14 @@
       "source": "BBC Sport - Rugby Union",
       "category": "rugby",
       "published": "2027-01-01T14:51:56Z"
+    },
+    {
+      "title": "Pressure and opportunity fuelling New Year's interpros",
+      "summary": "When the team-sheets were revealed for this weekend's second round of Christmas interpros, most observers would have done a double take when they saw Munster's starting team to face Connacht this even…",
+      "url": "https://www.rte.ie/sport/rugby/2027/0101/1604465-pressure-and-opportunity-fueling-new-years-interpros/",
+      "source": "RTÉ - Rugby",
+      "category": "irish-rugby",
+      "published": "2027-01-01T14:01:15Z"
     },
     {
       "title": "Ireland to face England in World Cup warm-up",
@@ -232,14 +248,6 @@
       "source": "BBC Sport - F1",
       "category": "f1",
       "published": "2026-12-28T16:25:32Z"
-    },
-    {
-      "title": "Welsh rugby's reasons to be optimistic in 2027",
-      "summary": "If Welsh rugby taught us anything in 2026, it's that pessimism isn't always rewarded, writes Gareth Rhys Owen.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport - Rugby Union",
-      "category": "rugby",
-      "published": "2026-12-28T04:28:56Z"
     },
     {
       "title": "Rugby Union Weekly: Team of the Year",
@@ -472,14 +480,6 @@
       "source": "RTÉ - Rugby",
       "category": "irish-rugby",
       "published": "2026-12-19T17:02:06Z"
-    },
-    {
-      "title": "Ulster rack up eight tries in rout of Ospreys",
-      "summary": "Ulster ran in eight tries as they thumped Ospreys 50-14 to make it three wins on the spin for Richie Murphy's men.",
-      "url": "https://www.rte.ie/sport/rugby/2026/1218/1603336-ulster-rack-up-eight-tries-in-rout-of-ospreys/",
-      "source": "RTÉ - Rugby",
-      "category": "irish-rugby",
-      "published": "2026-12-18T21:53:32Z"
     }
   ]
 }

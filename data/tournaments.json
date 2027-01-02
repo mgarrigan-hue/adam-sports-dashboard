@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:08:44Z",
+  "generated_at": "2027-01-02T03:35:32Z",
   "tournaments": [
     {
       "id": "six-nations-2027",
@@ -31,7 +31,7 @@
         "St Mary's College"
       ],
       "source": "local:schools.json",
-      "fetched_at": "2027-01-01T23:08:44Z",
+      "fetched_at": "2027-01-02T03:35:32Z",
       "results": [],
       "fixtures": []
     }
